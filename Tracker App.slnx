@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="Tracker App/Tracker App.vcxproj" Id="ba097f96-2034-4b09-a20d-8ce3ae25b0ab" />
+</Solution>
